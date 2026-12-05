@@ -1,0 +1,5 @@
+name: "fonetica-narracao"
+title: "Fonética para narração"
+description: "Revisa e mantém uma biblioteca fonética para narração em português com ElevenLabs v4, para a voz falar siglas e termos técnicos como se fala."
+category: "Work and knowledge"
+include_in_prompt: false
